@@ -1,16 +1,31 @@
-# qcm_corrector
+# QCM Corrector
 
-A new Flutter project.
+Application mobile **Flutter** de gestion et de correction automatique d'examens QCM.
 
-## Getting Started
+## Fonctionnalités
 
-This project is a starting point for a Flutter application.
+- Génération de grilles de réponses au format **PDF (A4, 6 grilles par page)**
+- **QR Code** sur chaque grille
+- Correction automatique par **OMR / OCR** à partir d'une photo de la grille
+- Stockage local des examens et des résultats avec **SQLite**
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+| Domaine | Outil |
+|---|---|
+| Framework | Flutter / Dart |
+| Base de données | SQLite |
+| Reconnaissance | OMR / OCR |
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Installation
+
+```bash
+git clone https://github.com/benazzouzeya12-stack/qcm_corrector.git
+cd qcm_corrector
+flutter pub get
+flutter run
+```
+
+## Auteur
+
+**Eya**, étudiante en Systèmes Embarqués et Mobiles, ISET Charguia
