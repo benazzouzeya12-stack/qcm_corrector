@@ -1,0 +1,1 @@
+ C:\\Users\\Lenovo\\AndroidStudioProjects\\qcm_corrector\\.dart_tool\\flutter_build\\6be420f5f0a49299f0ab49b9f4736157\\native_assets.yaml: 

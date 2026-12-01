@@ -1,0 +1,8 @@
+{
+  "title": "Exemple Flutter",
+  "questions": [
+    { "text": "Quel langage utilise Flutter ?", "options": ["Java", "Dart", "Kotlin", "Swift"], "correct": ["B"], "points": 1 },
+    { "text": "Quels widgets sont stateful ?", "options": ["StatefulWidget", "Text", "Checkbox", "Icon"], "correct": ["A", "C"], "points": 2 },
+    { "text": "Quelle base locale utilise ce projet ?", "options": ["SQLite", "Oracle", "Firebase", "MongoDB"], "correct": "A", "points": 1 }
+  ]
+}
